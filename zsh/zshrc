@@ -39,6 +39,7 @@ export ANDROID_HOME=~/Android/Sdk
 export PATH=~/.local/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH
 
 export DOCKER_BUILDKIT=1
+export RTK_PROXY_BIND=127.0.0.1:9654
 
 export EDITOR=nvim
 export VISUAL=nvim
