@@ -38,6 +38,9 @@ export ANDROID_HOME=~/Android/Sdk
 
 export PATH=~/.local/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH
 
+export DOTNET_ROOT=~/.dotnet
+export PATH=$DOTNET_ROOT:$DOTNET_ROOT/tools:$PATH
+
 export DOCKER_BUILDKIT=1
 export RTK_PROXY_BIND=127.0.0.1:9654
 
